@@ -1,0 +1,75 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+warehouse_marl.db
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model checkpoints and training artifacts
+checkpoints/
+checkpoint/
+trained_models/
+artifacts/
+runs_artifacts/
+training_artifacts/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.onnx
+
+# Generated data and runtime files
+tmp/
+temp/
+cache/
+uploads/
+exports/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test/runtime reports
+coverage.xml
+junit.xml
